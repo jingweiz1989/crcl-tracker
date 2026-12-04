@@ -201,20 +201,20 @@
 <!-- 顶部 KPI -->
 <div class="grid cols-5">
 <div class="card"><h3>当前股价</h3>
-<div class="kpi">$45.61 <span class="delta-down" style="font-size:14px;">-9.49%</span></div>
-<div class="kpi-sub">2026-12-03 收盘 · 自动更新 2026-12-04</div>
+<div class="kpi">$44.70 <span class="delta-down" style="font-size:14px;">-2.00%</span></div>
+<div class="kpi-sub">2026-12-04 收盘 · 自动更新 2026-12-05</div>
 </div>
 <div class="card"><h3>市值</h3>
 <div class="kpi">$26.4 B</div>
 <div class="kpi-sub">流通股 ~248.6M · EV ≈ $25.2B</div>
 </div>
 <div class="card"><h3>USDC 流通 <span class="live">LIVE</span></h3>
-<div class="kpi" id="usdcLive">$68.2 B</div>
+<div class="kpi" id="usdcLive">$68.4 B</div>
 <div class="kpi-sub" id="usdcLiveSub">DefiLlama 实时 · 自动刷新 2026-06-04</div>
 </div>
 <div class="card"><h3>稳定币总市场 <span class="live">LIVE</span></h3>
 <div class="kpi" id="totalStableLive">$280 B</div>
-<div class="kpi-sub" id="totalStableSub">USDC 24.4% · USDT 61.5%</div>
+<div class="kpi-sub" id="totalStableSub">USDC 24.5% · USDT 61.6%</div>
 </div>
 <div class="card"><h3>分析师共识</h3>
 <div class="kpi">Buy</div>
@@ -654,7 +654,7 @@
 <div class="kpi-sub">市占 ~58.8% · 仍领先</div>
 </div>
 <div class="card"><h3>USDC 流通 <span class="live">LIVE</span></h3>
-<div class="kpi" id="usdcLive2">$68.2 B</div>
+<div class="kpi" id="usdcLive2">$68.4 B</div>
 <div class="kpi-sub">市占 ~24% · GENIUS Act 受益</div>
 </div>
 <div class="card"><h3>3M 美债收益率</h3>
@@ -739,7 +739,7 @@
 <h2 class="section-title">₿ 加密市场环境（与 Circle 周期高度相关）</h2>
 <div class="grid cols-4">
 <div class="card"><h3>BTC 现价</h3>
-<div class="kpi">~$51.2K</div>
+<div class="kpi">~$48.3K</div>
 <div class="kpi-sub">距 ATH $126K <span class="neg">-42%</span> · 2025/10/06</div>
 </div>
 <div class="card"><h3>BTC 市值</h3>
@@ -1783,7 +1783,6 @@ new Chart(document.getElementById('usdcShareChart'), {
 // CRCL 日线 OHLCV（2026-01-22 → 2026-05-28，89 个交易日）
 // Source: stockanalysis.com
 const ohlcv = [
-  ["2026-06-04",90.89,95.18,89.2,90.54,12226800],
   ["2026-06-05",88.11,88.11,78.41,80.28,24729300],
   ["2026-06-08",84.01,84.13,81.4,82.53,10609400],
   ["2026-06-09",81.17,87.38,77.87,81.1,13527300],
@@ -1909,7 +1908,8 @@ const ohlcv = [
   ["2026-11-30",48.34,50.26,47.22,48.35,12892500],
   ["2026-12-01",50.41,51.2,49.13,49.52,10600000],
   ["2026-12-02",48.21,51.35,48.06,50.39,7362900],
-  ["2026-12-03",46.33,47.54,45.0,45.61,24022700]
+  ["2026-12-03",46.33,47.54,45.0,45.61,24167600],
+  ["2026-12-04",45.07,46.25,43.6,44.7,12839548]
 ];
 
 // 技术指标计算
